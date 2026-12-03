@@ -31,7 +31,8 @@ import sys
 TEXT = "Kimchi & Cheddar Omelette. 3 large eggs, 1 tbsp milk, 1/4 tsp salt, 3 tbsp drained chopped kimchi, 30 g grated cheddar, 1 spring onion, chopped, 1 tsp gochujang, 1 tbsp butter. 1. Whisk the eggs, milk, salt and gochujang 30 seconds until even. 2. Melt the butter in a 20 cm pan over medium heat, 1 minute, until foaming. 3. Pour in the eggs, stir 20 seconds, then leave 40 seconds to set. 4. Scatter kimchi, cheddar and spring onion over one half, fold, lid on, heat off, 30 seconds. The first cut floods the plate with molten cheese, and the kimchi's sour heat wakes it up. Variations: (1) Spam and cheese - fry 40 g diced spam 2 minutes first, then cook the eggs in its fat. (2) Swap the kimchi for 3 tbsp sauerkraut and the cheddar for Swiss - same tang, milder fire. Tips: (1) Drain the kimchi hard - wet kimchi steams the eggs and kills the gold. (2) Mix the gochujang into the eggs, not the pan - it colours every bite. (3) Fold while the top glistens; the lid finishes it without rubber."
 
 OUTPUT_DIR = "/output"
-ENTRY_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
+ENTRY_FILENAME = "entry.txt"
+ENTRY_PATH = os.path.join(OUTPUT_DIR, ENTRY_FILENAME)
 
 
 def validate_entry(text: str) -> int:
